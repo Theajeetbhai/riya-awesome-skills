@@ -1,0 +1,5 @@
+.env
+.env.*
+*.keystore
+*.jks
+google-services.json
